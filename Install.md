@@ -1,8 +1,8 @@
 ***
 **YOU NEED:**
-1. root >= v6.X.X
-2. python >= 3.x 
-3. pyPDF2 to produce the final report
+>*  root >= v6.X.X 
+>* python >= 3.x 
+>* pyPDF2 to produce the final report
 
 ***
 **HOW TO INSTALL:**
