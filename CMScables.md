@@ -28,7 +28,6 @@ The output names are composed of TEST_NAME__PROGRAM_EXECUTION_DATE.pdf/root
 
 ***
 ***
-***
 **YOU NEED:**
 >*  root >= v6.X.X 
 >* python >= 3.x 
@@ -47,5 +46,5 @@ The output names are composed of TEST_NAME__PROGRAM_EXECUTION_DATE.pdf/root
 >* make OPTION=AUTO_TEST / make
 ***
 In every case you can perform a test using:
-./CMScables --input [PATH_TO_TXT_FILE] 
+./CMScables --input [PATH_TO_TXT_FILE] --output [PATH_to_REPORT_PDF]
 
