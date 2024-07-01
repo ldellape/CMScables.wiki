@@ -14,7 +14,7 @@ DO NOT CHANGE THE TXT FILES PROVIDED MY CEETIS!!!
     c- The results of which type of test to plot (continuity, isolation, or both)
     d- Whether to also produce the final report.
 3. From command line by typing:
-   ./CMScables --input [PATH_TO_TXT_FILE] 
+   ./CMScables --input [PATH_TO_TXT_FILE] --mode [OPTION]
 ***
 
 **HOW TO ADD NEW TESTS TO PLOT:**
