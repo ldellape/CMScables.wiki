@@ -41,13 +41,12 @@ The output names are composed of TEST_NAME__PROGRAM_EXECUTION_DATE.pdf/root
 **HOW TO INSTALL:**
 >* git clone https://github.com/ldellape/CMScables
 >* pip install pyPDF2
->* make OPTION=AUTO_TEST (if you want the automatic mode)
->* make (if you want the second mode)
+>* make OPTION=AUTO_TEST (if you want the automatic mode) or make (if you want the second mode)
 
 ***
 **IF YOU WANT TO CHANGE MODE:**
 >* rm -r build 
->* make OPTION=AUTO_TEST / make
+>* make OPTION=AUTO_TEST or make
 ***
 
 
