@@ -51,6 +51,7 @@ The output names are composed of TEST_NAME__PROGRAM_EXECUTION_DATE.pdf/root
 ***
 If you want to build the executable outside the current directory use:
 >* make OPTION=AUTO_TEST PREFIX=path/to/location/of/executable
+
 The script produce some temporary files that are deleted automatically.
 
 TODO:
