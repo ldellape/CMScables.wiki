@@ -1,5 +1,7 @@
 _**Script to produce the CMScables phase II report.**_
 
+![](https://upload.wikimedia.org/wikipedia/commons/e/e5/Logo_INFN.png)
+
 ***
 DO NOT CHANGE THE TXT FILES PROVIDED MY CEETIS!!!
 
@@ -11,7 +13,8 @@ DO NOT CHANGE THE TXT FILES PROVIDED MY CEETIS!!!
     b- Whether to plot one or more results together for comparison
     c- The results of which type of test to plot (continuity, isolation, or both)
     d- Whether to also produce the final report.
-
+3. From command line by typing:
+   ./CMScables --input [PATH_TO_TXT_FILE] 
 ***
 
 **HOW TO ADD NEW TESTS TO PLOT:**
@@ -46,6 +49,5 @@ The output names are composed of TEST_NAME__PROGRAM_EXECUTION_DATE.pdf/root
 >* rm -r build 
 >* make OPTION=AUTO_TEST / make
 ***
-In every case you can perform a test using:
-./CMScables --input [PATH_TO_TXT_FILE] --output [PATH_to_REPORT_PDF]
+
 
