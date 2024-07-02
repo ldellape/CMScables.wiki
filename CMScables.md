@@ -31,10 +31,12 @@ DO NOT CHANGE THE TXT FILES PROVIDED MY CEETIS!!!
 The output names are composed of TEST_NAME__PROGRAM_EXECUTION_DATE.pdf/root
 
 ***
-PLOTS FOR LV CABLES VERSUS TIME:
-plots for LV cables resistence versus time acquisition can be drawn as well. They are saved in: ./output/plotsTimeResistence
+**PLOTS FOR LV CABLES VERSUS TIME:**
+plots for LV cables resistence versus time acquisition can be drawn as well. 
+They are saved in: ./output/plotsTimeResistence
 To attach also these plots in the final report in the automatic mode compile:
 >* make OPTION=AUTO_TEST TIME_RES
+
 If you use the mode #2, the resistence vs time plots is one of the option
 ***
 
