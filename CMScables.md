@@ -9,10 +9,10 @@ DO NOT CHANGE THE TXT FILES PROVIDED MY CEETIS!!!
 1. Automatically processes the results of the most recent test conducted in chronological order and produces the final report. (AUTO_TEST)
 2. Selecting one or more tests by navigating through the directory (INTER_TEST)
     In the second case (INTER_TEST), the following options can be selected:
-    a- Which and how many tests among all those present in the directory ./input/FULL_TEST_su_cavo_ps_pp1_V3
-    b- Whether to plot one or more results together for comparison
-    c- The results of which type of test to plot (continuity, isolation, or both)
-    d- Whether to also produce the final report.
+    a. Which and how many tests among all those present in the directory ./input/FULL_TEST_su_cavo_ps_pp1_V3
+    b. Whether to plot one or more results together for comparison
+    c. The results of which type of test to plot (continuity, isolation, or both)
+    d. Whether to also produce the final report.
 3. From command line by typing:
    ./CMScables --input [PATH_TO_TXT_FILE] --mode [OPTION]
 ***
