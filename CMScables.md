@@ -1,8 +1,5 @@
 _**Script to produce the CMScables phase II report.**_
 
-![](https://upload.wikimedia.org/wikipedia/commons/e/e5/Logo_INFN.png)
-![](https://cms-docdb.cern.ch/cgi-bin/PublicDocDB/RetrieveFile?docid=3045&filename=CMSlogo_black_label_1024_May2014.png&version=3)
-
 ***
 DO NOT CHANGE THE TXT FILES PROVIDED MY CEETIS!!!
 
