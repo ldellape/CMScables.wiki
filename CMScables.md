@@ -12,8 +12,8 @@ DO NOT CHANGE THE TXT FILES PROVIDED MY CEETIS!!!
     * Which and how many tests among all those present in the directory ./input/FULL_TEST_su_cavo_ps_pp1_V3
     * Whether to plot one or more results together for comparison
     * The results of which type of test to plot (continuity, isolation, or both)
-    * If you wan to plot also LV cables resistence versus time
-    * Whether to also produce the final report.
+    * If you want to plot also LV cables resistence versus time
+    * If you want to also produce the final report.
 3. From command line by typing:
    * ./CMScables --input [PATH_TO_TXT_FILE] --mode [OPTION]
    * [OPTION] = 0,1,2 --> 0 for continuity, 1, for isolation, 2 for both. Default is continuity test.
@@ -22,30 +22,29 @@ DO NOT CHANGE THE TXT FILES PROVIDED MY CEETIS!!!
 **HOW TO ADD NEW TESTS TO PLOT:**
 1. The .txt file produced by the CEETIS software should be copied into the directory ./input/FULL_TEST_su_cavo_ps_pp1_V3/CABLE_NAME/
 2. The .pdf file produced by the CEETIS software should be copied into ./input/pdf_ceetis/
+3. The .ini files produced by the CEETIS software should be copied into the directory ./input/FULL_TEST_su_cavo_ps_pp1_V3/CABLE_NAME/VALORI/DATE_OF_THE_TEST/
 
 ***
 
 **OUTPUT INCLUDES:**
-1. Final test report in the directory ./output/report/
-2. Produced plots, saved in ./output/plots/SingleCable/ if only one test was processed, or in ./output/plots/CheckCable/ if multiple tests were selected.
-3. .root file containing all the histograms/graphs, including those not plotted in the report, saved in ./output/rootFiles/
+1. Final report in the directory ./output/report/
+2. Produced plots, saved in ./output/plots/SingleCable/ if only one test was selected, or in ./output/plots/CheckCable/ if multiple tests were selected.
+3. .root file containing all the histograms, including those not plotted in the report, saved in ./output/rootFiles/
+4. LV/LVR cables resistence versus time in ./output/plotsTimeResistence/
 
-The output names are composed of TEST_NAME__PROGRAM_EXECUTION_DATE.pdf/root
+The output names are composed of TEST_NAME__PROGRAM_EXECUTION_DATE_AND_TIM.pdf/root
 
 ***
 **PLOTS FOR LV CABLES VERSUS TIME:**
 plots for LV cables resistence versus time acquisition can be drawn as well. 
-They are saved in: ./output/plotsTimeResistence
-To attach also these plots in the final report in the automatic mode compile:
->* make OPTION=AUTO_TEST TIME_RES
-
-If you use the mode #2, the resistence vs time plots is one of the option
+To attach also these plots in the final report in the automatic mode you should compile using:
+* make OPTION=AUTO_TEST TIME_RES
 ***
 
 **YOU NEED:**
->*  root >= v6.X.X 
->* python >= 3.x 
->* pyPDF2 to produce the final report
+* root v6.X.X 
+* python 3.x 
+* pyPDF2 to produce the final report
 
 ***
 **HOW TO INSTALL:**
@@ -67,11 +66,15 @@ If you use the mode #2, the resistence vs time plots is one of the option
 * make ---> if you want mode 2
 
 ***
-***
 If you want to build the executable outside the current directory use:
-* make OPTION=AUTO_TEST PREFIX=path/to/location/of/executable
+* make [MODE OPTION] PREFIX=path/to/location/of/executable
+where 
+* [MODE OPTION] is "OPTION=AUTO_TEST" , "OPTION=AUTO_TEST TIME=YES" or nothing as described. 
+***
 
 The script produce some temporary files that are deleted automatically.
+Information on the script are available also typing "./CMScables --doc"
+
 
 
 
