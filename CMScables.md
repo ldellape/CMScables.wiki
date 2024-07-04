@@ -1,7 +1,7 @@
 _**Script to produce the CMScables phase II report.**_
 
 ***
-DO NOT CHANGE THE TXT FILES PROVIDED MY CEETIS!!!
+DO NOT CHANGE THE TXT FILES PROVIDED BY CEETIS!!!
 
 **IT CAN BE RUN IN THREE MODES:**
 1. Automatically processes the results of the most recent test conducted in chronological order and produces the final report. (AUTO_TEST)
