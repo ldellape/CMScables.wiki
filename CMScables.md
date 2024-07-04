@@ -14,6 +14,7 @@ DO NOT CHANGE THE TXT FILES PROVIDED BY CEETIS!!!
     * If you want to also produce the final report.
 3. From command line by typing:
    * ./CMScables --input [PATH_TO_TXT_FILE] --mode [OPTION]
+      [PATH_TO_TXT_FILE] should be of type CableXX/NAME_OF_THE_TEST.txt
    * [OPTION] = 0,1,2 --> 0 for continuity, 1, for isolation, 2 for both. Default is continuity test.
 ***
 
