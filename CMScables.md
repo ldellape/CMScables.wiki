@@ -5,8 +5,8 @@ DO NOT CHANGE THE TXT FILES PROVIDED BY CEETIS!!!
 
 **IT CAN BE RUN IN THREE MODES:**
 1. Automatically processes the results of the most recent test conducted in chronological order and produces the final report. (AUTO_TEST)
-2. Selecting one or more tests by navigating through the directory (INTER_TEST)
-    In the second case (INTER_TEST), the following options can be selected:
+2. Selecting one or more tests by navigating through the directory.
+    In this second case, the following options can be selected:
     * Which and how many tests among all those present in the directory ./input/FULL_TEST_su_cavo_ps_pp1_V3
     * Whether to plot one or more results together for comparison
     * The results of which type of test to plot (continuity, isolation, or both)
