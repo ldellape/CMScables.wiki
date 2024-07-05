@@ -1,5 +1,5 @@
 _**Script to produce the CMScables phase II report.**_
-
+![](https://cms-docdb.cern.ch/cgi-bin/PublicDocDB/RetrieveFile?docid=3045&filename=CMSlogo_black_red_nolabel_128_May2014.png&version=3)
 ***
 DO NOT CHANGE THE TXT FILES PROVIDED BY CEETIS!!!
 
