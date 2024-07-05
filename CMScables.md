@@ -1,15 +1,14 @@
 _**Script to produce the CMScables phase II report.**_
-![](https://cms-docdb.cern.ch/cgi-bin/PublicDocDB/RetrieveFile?docid=3045&filename=CMSlogo_black_red_nolabel_128_May2014.png)
 ***
 DO NOT CHANGE THE TXT FILES PROVIDED BY CEETIS!!!
 
 **IT CAN BE RUN IN THREE MODES:**
-1. Automatically processes the results of the most recent test conducted in chronological order and produces the final report. (AUTO_TEST)
-2. Selecting one or more tests by navigating through the directory.
+1. Automatically processes the results of the most recent test conducted in chronological order and produces the final report with or without LV/LVR/PHR cables resistence versus time. (AUTO_TEST)
+2. Selecting one or more tests by navigating through the directories.
     In this second case, the following options can be selected:
     * Which and how many tests among all those present in the directory ./input/FULL_TEST_su_cavo_ps_pp1_V3
     * Whether to plot one or more results together for comparison
-    * The results of which type of test to plot (continuity, isolation, or both)
+    * The results of which type of test to plot (continuity, isolation or both)
     * If you want to plot also LV cables resistence versus time
     * If you want to also produce the final report.
 3. From command line by typing:
@@ -31,13 +30,13 @@ DO NOT CHANGE THE TXT FILES PROVIDED BY CEETIS!!!
 3. .root file containing all the histograms, including those not plotted in the report, saved in ./output/rootFiles/
 4. LV/LVR cables resistence versus time in ./output/plotsTimeResistence/
 
-The output names are composed of TEST_NAME__PROGRAM_EXECUTION_DATE_AND_TIM.pdf/root
+The output names are composed of TEST_NAME__PROGRAM_EXECUTION_DATE_AND_TIME.pdf/root
 
 ***
 **PLOTS FOR LV CABLES VERSUS TIME:**
 plots for LV cables resistence versus time acquisition can be drawn as well. 
-To attach also these plots in the final report in the automatic mode you should compile using:
-* make OPTION=AUTO_TEST TIME_RES
+To attach also these plots in the final report in the automatic mode you should compile with:
+* make OPTION=AUTO_TEST TIME_RES=YES
 ***
 
 **YOU NEED:**
