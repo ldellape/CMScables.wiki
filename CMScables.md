@@ -1,12 +1,11 @@
-***
+
 _**Script to produce the CMScables phase II report.**_
 
 
-<img src="https://tikz.net/wp-content/uploads/2023/09/CMS_logo-007.png" alt="https://tikz.net/wp-content/uploads/2023/09/CMS_logo-007.png" width="400" height="400" class="shrinkToFit transparent">
+<img src="https://tikz.net/wp-content/uploads/2023/09/CMS_logo-007.png" alt="https://tikz.net/wp-content/uploads/2023/09/CMS_logo-007.png" width="350" height="350" class="shrinkToFit transparent">
 
-
-DO NOT CHANGE THE TXT FILES PROVIDED BY CEETIS!!!
 ***
+DO NOT CHANGE THE TXT FILES PROVIDED BY CEETIS!!!
 **IT CAN BE RUN IN THREE MODES:**
 1. Automatically processes the results of the most recent test conducted in chronological order and produces the final report with or without LV/LVR/PHR cables resistence versus time. (AUTO_TEST)
 2. Selecting one or more tests by navigating through the directories.
