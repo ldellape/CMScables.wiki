@@ -2,6 +2,8 @@
 _**Script to produce the CMScables phase II report.**_
 
 
+<img decoding="async" src="https://www.sharper-night.it/wp-content/uploads/event-manager-uploads/organizer_logo/2022/09/INFN_NOME_ESTESO.png" alt="INFN - Istituto Nazionale Fisica Nucleare di Perugia" width="300" height="210">
+
 <img src="https://tikz.net/wp-content/uploads/2023/09/CMS_logo-007.png" alt="https://tikz.net/wp-content/uploads/2023/09/CMS_logo-007.png" width="200" height="200" class="shrinkToFit transparent">
 
 ***
@@ -76,7 +78,8 @@ where
 ***
 The script produce some temporary files that are deleted automatically.
 Information on the script are available also typing 
-* ./CMScables --doc
+* ./CMScables --doc or ./CMScables --help
+
 
 
 
