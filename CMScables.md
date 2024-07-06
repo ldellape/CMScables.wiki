@@ -2,7 +2,7 @@
 _**Script to produce the CMScables phase II report.**_
 
 
-<img src="https://tikz.net/wp-content/uploads/2023/09/CMS_logo-007.png" alt="https://tikz.net/wp-content/uploads/2023/09/CMS_logo-007.png" width="350" height="350" class="shrinkToFit transparent">
+<img src="https://tikz.net/wp-content/uploads/2023/09/CMS_logo-007.png" alt="https://tikz.net/wp-content/uploads/2023/09/CMS_logo-007.png" width="300" height="300" class="shrinkToFit transparent">
 
 ***
 DO NOT CHANGE THE TXT FILES PROVIDED BY CEETIS!!!
