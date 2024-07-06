@@ -1,7 +1,12 @@
-_**Script to produce the CMScables phase II report.**_
 ***
-DO NOT CHANGE THE TXT FILES PROVIDED BY CEETIS!!!
+_**Script to produce the CMScables phase II report.**_
 
+
+<img src="https://tikz.net/wp-content/uploads/2023/09/CMS_logo-007.png" alt="https://tikz.net/wp-content/uploads/2023/09/CMS_logo-007.png" width="400" height="400" class="shrinkToFit transparent">
+
+
+DO NOT CHANGE THE TXT FILES PROVIDED BY CEETIS!!!
+***
 **IT CAN BE RUN IN THREE MODES:**
 1. Automatically processes the results of the most recent test conducted in chronological order and produces the final report with or without LV/LVR/PHR cables resistence versus time. (AUTO_TEST)
 2. Selecting one or more tests by navigating through the directories.
@@ -69,10 +74,11 @@ If you want to build the executable outside the current directory use:
 where 
 * [MODE OPTION] is "OPTION=AUTO_TEST" , "OPTION=AUTO_TEST TIME=YES" or nothing as described. 
 ***
-
 The script produce some temporary files that are deleted automatically.
 Information on the script are available also typing 
 * ./CMScables --doc
+
+
 
 
 
