@@ -4,8 +4,8 @@ include/<br>
 ├── def_variables.h  ( decalration of global variables ) <br>
 ├── input.h ( function to choose from command line option using mode 2 ) <br>
 ├── style.h ( style to draw graphs of resistence vs time ) <br>
-├── user_func.h ( decalration of functions implemented in strc directory + decalaration and implementetion of function called only in the main script) <br>
-└── py_run.h<br> (decalration of python functions, implemented in py_run.cpp) <br>
+├── user_func.h ( decalration of functions implemented in strc directory + decalaration and implementetion of function called only in the main script<br>
+└── py_run.h (decalration of python functions, implemented in py_run.cpp) <br>
 
 src/<br>
 ├── ReadTestOutput.cpp (fill trees with data from the test)  <br>
