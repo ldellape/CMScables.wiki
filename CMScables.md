@@ -80,6 +80,7 @@ The script produce some temporary files that are deleted automatically.
 Information on the script are available also typing 
 * ./CMScables --doc or ./CMScables --help
 
+luca.dellapenna@pg.infn.it
 
 
 
