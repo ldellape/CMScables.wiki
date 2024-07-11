@@ -19,9 +19,9 @@ DO NOT CHANGE THE TXT FILES PROVIDED BY CEETIS!!!
     * If you want to plot also LV cables resistence versus time
     * If you want to also produce the final report.
 3. From command line by typing:
-   * ./CMScables --input [PATH_TO_TXT_FILE] --mode [OPTION] .<sr>
-where .<sr>
-[PATH_TO_TXT_FILE] should be of type CableXX/NAME_OF_THE_TEST.txt .<sr>
+   * ./CMScables --input [PATH_TO_TXT_FILE] --mode [OPTION] <br>
+where <br>
+[PATH_TO_TXT_FILE] should be of type CableXX/NAME_OF_THE_TEST.txt <br>
 [OPTION] = 0,1,2 --> 0 for continuity, 1, for isolation, 2 for both. Default is continuity test. 
 ***
 
@@ -81,7 +81,7 @@ The script produce some temporary files that are deleted automatically.
 Information on the script are available also typing 
 * ./CMScables --doc or ./CMScables --help
 ***
-luca.dellapenna@cern.ch
+Contact: luca.dellapenna@cern.ch or luca.dellapenna@pg.infn.it
 ***
 
 
