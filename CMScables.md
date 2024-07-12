@@ -64,7 +64,7 @@ To attach also these plots in the final report in the automatic mode you should 
 
 ***
 **IF YOU WANT TO CHANGE MODE:**
-* rm -r build 
+* make clean 
 * make OPTION=AUTO_TEST --> if you want mode 1
 * or
 * make OPTION=AUTO_TEST TIME=YES --> if you want mode 1 with also LV resistence versus time
