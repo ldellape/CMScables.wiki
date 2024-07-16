@@ -84,6 +84,9 @@ Information on the script are available also typing
 Contact: luca.dellapenna@cern.ch or luca.dellapenna@pg.infn.it
 ***
 
+NOTE: some functions and variables are actually not used. Same namespace are included without, at the time, a practical reason. This is for future extension to split the same script with also the octopus cable.
+
+***
 
 
 
